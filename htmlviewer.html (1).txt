@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  
+  <script src="https://medievalkin.com/d2/18/62/d21862156b42e4efbdff32c375814835.js"></script>
+  
+  <script>(function(s){s.dataset.zone='10266743',s.src='https://gizokraijaw.net/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+  
+  <script>(function(s){s.dataset.zone='10266735',s.src='https://groleegni.net/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>মোবাইল নম্বর যাচাইকরণ | গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</title>
+
+<style>
+:root {
+  --gov-green: #006a4e;
+  --gov-red: #c8102e;
+  --bg: #f8fbfa;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --text-light: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Header */
+.gov-header {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.gov-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gov-logo-full {
+  height: 55px;
+  width: auto;
+}
+
+.gov-text {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--gov-green);
+  text-align: right;
+  line-height: 1.2;
+}
+
+.gov-text small {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Top Notice */
+.top-notice {
+  background: linear-gradient(135deg, var(--gov-red), #a50f24);
+  color: white;
+  text-align: center;
+  padding: 8px 20px;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 3px 10px rgba(200,16,46,0.25);
+}
+
+.top-notice::before {
+  content: "📢";
+  font-size: 18px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.top-notice b {
+  color: #fff;
+  font-weight: 900;
+  font-size: 15px;
+}
+
+/* Custom Success Popup */
+.custom-success {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.custom-success-box {
+  background: white;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  overflow: hidden;
+  animation: slideUp 0.4s ease;
+}
+
+.custom-success-header {
+  background: linear-gradient(135deg, var(--gov-green), #00855f);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.custom-success-body {
+  padding: 24px;
+  text-align: center;
+  font-size: 18px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.custom-success-button {
+  width: 100%;
+  padding: 16px;
+  background: var(--gov-green);
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* নতুন Sorry বাটন */
+.sorry-button {
+  width: 100%;
+  padding: 16px;
+  background: var(--gov-red);
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sorry-button:hover {
+  background: #a50f24;
+  transform: translateY(-2px);
+}
+
+/* Custom Error Popup */
+.custom-alert {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.custom-alert-box {
+  background: white;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  overflow: hidden;
+  animation: slideUp 0.4s ease;
+}
+
+.custom-alert-header {
+  background: linear-gradient(135deg, var(--gov-green), #00855f);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.custom-alert-body {
+  padding: 24px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.custom-alert-button {
+  width: 100%;
+  padding: 16px;
+  background: var(--gov-green);
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(50px); } to { transform: translateY(0); } }
+
+/* Main Container */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.card-header {
+  background: linear-gradient(135deg, var(--gov-green), #00855f);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.card-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.card-header p {
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+.card-body {
+  padding: 40px;
+}
+
+.info-box {
+  background: #f0f8f5;
+  border-left: 5px solid var(--gov-green);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  font-size: 15px;
+  color: var(--text-light);
+}
+
+.memorial-img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 30px 0;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 10px;
+  color: var(--gov-green);
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 18px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--gov-green);
+  background: white;
+  box-shadow: 0 0 0 4px rgba(0,106,78,0.1);
+}
+
+button {
+  width: 100%;
+  padding: 18px;
+  font-size: 19px;
+  font-weight: 800;
+  background: var(--gov-green);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0,106,78,0.25);
+  margin-bottom: 30px;
+}
+
+button:hover {
+  background: #005a42;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,106,78,0.3);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Operator Logos - এক লাইনে ছোট সাইজ (20px) */
+.operator-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 10px;
+  flex-wrap: nowrap;
+}
+
+.operator-logos img {
+  height: 20px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.operator-logos img:hover {
+  transform: scale(1.3);
+}
+
+/* New Offer Section */
+.offer-section {
+  max-width: 800px;
+  margin: 60px auto 40px;
+  padding: 0 20px;
+}
+
+.offer-card {
+  background: linear-gradient(135deg, #e6f4ea, #f0f8f5);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border-left: 6px solid var(--gov-green);
+}
+
+.offer-card h2 {
+  font-size: 24px;
+  color: var(--gov-green);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.offer-card p {
+  font-size: 16px;
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+.offer-card strong {
+  color: var(--gov-green);
+}
+
+.offer-card .highlight {
+  background: var(--gov-green);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 800;
+}
+
+.offer-separator {
+  height: 2px;
+  background: var(--gov-green);
+  margin: 30px 0;
+  border-radius: 2px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-light);
+  font-size: 14px;
+  margin-top: 60px;
+  border-top: 1px solid #e2e8f0;
+}
+
+audio { display: none; }
+
+/* নতুন টেম্পোরারি সাকসেস পপআপ স্টাইল (আসল ডিজাইনের সাথে মিল রেখে) */
+.temp-success {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.temp-success-box {
+  background: white;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  overflow: hidden;
+  animation: slideUp 0.4s ease;
+}
+
+.temp-success-header {
+  background: linear-gradient(135deg, #ffd700, #ffaa00);
+  color: #1e293b;
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 800;
+}
+</style>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Header -->
+<header class="gov-header">
+  <div class="gov-wrap">
+    <img class="gov-logo-full" src="https://socialprotection.gov.bd/wp-content/uploads/2022/05/bangladesh-govt-logo.png" alt="গণপ্রজাতন্ত্রী বাংলাদেশ সরকার লোগো">
+
+    <div class="gov-text">
+      গণপ্রজাতন্ত্রী বাংলাদেশ সরকার
+      <small>ডিজিটাল সেবা প্ল্যাটফর্ম</small>
+    </div>
+  </div>
+</header>
+
+<!-- Top Notice -->
+<div class="top-notice">
+  <b>ডিজিটাল সচেতনতা কার্যক্রম:</b> সরকারি উদ্যোগ অনুকরণে প্রস্তুতকৃত ইন্টারফেস
+</div>
+
+<!-- Main Content -->
+<div class="container">
+  <div class="card">
+    <div class="card-header">
+      <h1>মোবাইল নম্বর তথ্য যাচাইকরণ</h1>
+      <p>সরকারি ডিজিটাল সুবিধা গ্রহণের জন্য নিবন্ধিত নম্বর যাচাই করুন</p>
+    </div>
+
+    <div class="card-body">
+      <div class="info-box">
+        সরকার ঘোষিত বিভিন্ন ডিজিটাল সুবিধা (যেমন: <b>ফ্রি ২ জিবি ডাটা, এসএমএস সুবিধা</b> ইত্যাদি) সাধারণত নির্দিষ্ট সময় ও শর্তসাপেক্ষে প্রদান করা হয়।<br><br>
+        এই প্ল্যাটফর্মটি তথ্য প্রদর্শনের উদ্দেশ্যে তৈরি করা হয়েছে।
+      </div>
+
+      <img class="memorial-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%B8%E0%A7%8C%E0%A6%A7_-_The_National_Martyrs%27_Monument_of_Bangladesh.jpg/2560px-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC_%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A7%83%E0%A6%A4%E0%A6%BF_%E0%A6%B8%E0%A7%8C%E0%A6%A7_-_The_National_Martyrs%27_Monument_of_Bangladesh.jpg" alt="জাতীয় স্মৃতি সৌধ">
+
+      <div class="form-group">
+        <label for="phone">আপনার মোবাইল নম্বর লিখুন</label>
+        <input type="text" id="phone" placeholder="উদাহরণ: 01XXXXXXXXX" maxlength="11">
+      </div>
+
+      <button id="check">তথ্য যাচাই করুন</button>
+
+      <!-- Operator Logos - এক লাইনে 20px -->
+      <div class="operator-logos">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOpSxHPhlY71WoA354SsNp0m3sCz4Qxc7IOsZtWVP6Cg&s=10" alt="Grameenphone">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMrg1YCX4HbpFb5xTBu9C757NzMrbYvKU23aUFQ4f4xA&s" alt="Airtel">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDUT8LPRBoMwBzOgg2CWS7cnifK0Z6tNouhb0E3y4xUQ&s" alt="Robi">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW5NcEFwbLUzkZJtjLY1_4LgLb9FhacfdBmDIRj_o05xEen7Vm58_Az88&s" alt="Banglalink">
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- New Offer Section -->
+<div class="offer-section">
+  <div class="offer-card">
+    <h2>🎉 ফ্রি ইন্টারনেট অফার: জনগণের জন্য স্বাধীন ইন্টারনেট ব্যবহারের আনন্দ!</h2>
+    <p>“কেউ কেড়ে নেবে না ইন্টারনেট ব্যবহারের স্বাধীনতা।”</p>
+    <p>শুক্রবার, <strong>১৮ জুলাই</strong>, গ্রাহকদের মোবাইল অপারেটরগুলো <span class="highlight">৫ দিন মেয়াদি ১ জিবি ফ্রি ডাটা</span> প্রদান করেছে।</p>
+    <p>বিটিআরসির বিজ্ঞপ্তিতে বলা হয়েছে, জুলাই গণঅভ্যুত্থান দিবস পালন, জনআকাঙ্ক্ষা পূরণ ও জনস্বার্থে <strong>১৮ জুলাই ফ্রি ইন্টারনেট ডে</strong> ঘোষণা উপলক্ষে গ্রাহকদের ফ্রি ইন্টারনেট প্রদান করা হয়েছে। মোবাইল ফোন অপারেটরদের এ বিষয়ে নির্দেশনা <strong>৯ জুলাই</strong> প্রদান করা হয়।</p>
+    <p>বিটিআরসির স্পেকট্রাম বিভাগের মহাপরিচালক <strong>ব্রিগেডিয়ার জেনারেল এস এম মনিরুজ্জামান</strong> জানিয়েছেন, ১৮ জুলাই স্মরণে ডাক ও টেলিযোগাযোগ বিভাগের গত <strong>৩ জুলাই</strong> নির্দেশনা এবং <strong>৮ জুলাই</strong> কমিশনের ভাইস-চেয়ারম্যানের সভাপতিত্বে অনুষ্ঠিত সভার সিদ্ধান্ত অনুযায়ী মোবাইল অপারেটরদের নির্দেশনা প্রদান করা হয়েছে।</p>
+  </div>
+
+  <div class="offer-separator"></div>
+
+  <div class="offer-card">
+    <h2>🎊 নতুন বছরের বিশেষ উপহার!</h2>
+    <p>নতুন বছর উদযাপন উপলক্ষে, আমাদের সম্মানিত গ্রাহকদের জন্য <span class="highlight">ফ্রি ২ জিবি ইন্টারনেট</span> উপহার দেওয়া হচ্ছে।</p>
+    <p>⏳ <strong>সীমিত সময়ের জন্য প্রযোজ্য।</strong></p>
+    <p>এটি আপনার নতুন বছরের ইন্টারনেট ব্যবহারকে আরও আনন্দময় করে তুলবে।</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  © ২০২৬ | ডিজিটাল সেবা প্ল্যাটফর্ম • গণপ্রজাতন্ত্রী বাংলাদেশ সরকার<br>
+  
+</div>
+
+<!-- নতুন ৫ সেকেন্ডের সুন্দর সাকসেস পপআপ -->
+<div class="temp-success" id="tempSuccess">
+  <div class="temp-success-box">
+    <div class="temp-success-header">
+      অভিনন্দন! 🎉 ২০২৬ সালের বিশেষ উপহার
+    </div>
+    <div class="custom-success-body" style="padding: 30px;">
+      <img src="https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2022/02/23/21st_supplement.jpg" 
+           alt="" 
+           style="width:100%; max-height:180px; border-radius:12px; margin-bottom:20px; display:block;">
+      
+      <p><strong>নম্বর:</strong> <span id="userNumberDisplay"></span></p>
+      <p style="font-size:22px; color:var(--gov-green); margin:15px 0;">
+        আপনি পেয়েছেন <strong><span id="randomGBDisplay">2</span> জিবি</strong> ফ্রি ইন্টারনেট!
+      </p>
+      <p style="color:#555; font-size:16px;">উপভোগ করুন এই নতুন বছরের আনন্দ! 🌟</p>
+    </div>
+  </div>
+</div>
+
+<!-- Success Popup (আগেরটা একদম অপরিবর্তিত) -->
+<div class="custom-success" id="customSuccess">
+  <div class="custom-success-box">
+    <div class="custom-success-header">
+      চেটের বাল
+    </div>
+    <div class="custom-success-body">
+      কিরে বোকা চোদা কি খবর তর 🤣🫵<br><br>
+      <strong>যে হারামজাদা এই পেজ বানাইছে, তারে গালি দিতে চাইলে সরা সরি 👉 গালি দিন 👈 এই বাটোম চাপেন ! 🔥😈</strong>
+    </div>
+    <button class="custom-success-button" id="successClose">ঠিক আছে</button>
+    <button class="sorry-button" id="sorryButton">গালি দিন 🤬</button>
+  </div>
+</div>
+
+<!-- Error Popup -->
+<div class="custom-alert" id="customAlert">
+  <div class="custom-alert-box">
+    <div class="custom-alert-header">
+      বাংলাদেশ গভর্নমেন্ট
+    </div>
+    <div class="custom-alert-body" id="alertMessage">
+      এটি একটি বৈধ বাংলাদেশি মোবাইল নম্বর নয়।<br>সঠিক ১১ ডিজিটের নম্বর প্রদান করুন (যেমন: 01XXXXXXXXX)
+    </div>
+    <button class="custom-alert-button" id="alertClose">ঠিক আছে</button>
+  </div>
+</div>
+
+<!-- Audio -->
+<audio id="bg" src="https://number-to-full-info.vercel.app/123.mp3" preload="auto" loop playsinline></audio>
+
+<script>
+const audio = document.getElementById("bg");
+const btn = document.getElementById("check");
+const phoneInput = document.getElementById("phone");
+const customAlert = document.getElementById("customAlert");
+const alertMessage = document.getElementById("alertMessage");
+const alertClose = document.getElementById("alertClose");
+const customSuccess = document.getElementById("customSuccess");
+const successClose = document.getElementById("successClose");
+const sorryButton = document.getElementById("sorryButton");
+const tempSuccess = document.getElementById("tempSuccess");
+
+let unlocked = false;
+
+// অডিও আনলক
+document.body.addEventListener("click", function unlockAudio() {
+  if (unlocked) return;
+  audio.muted = true;
+  audio.play().then(() => {
+    audio.pause();
+    audio.currentTime = 0;
+    audio.muted = false;
+    unlocked = true;
+  }).catch(() => {});
+  document.body.removeEventListener("click", unlockAudio);
+}, { once: true });
+
+// পপআপ বন্ধ করা
+alertClose.addEventListener("click", () => {
+  customAlert.style.display = "none";
+});
+
+successClose.addEventListener("click", () => {
+  customSuccess.style.display = "none";
+});
+
+// সরি বাটন ক্লিকে YouTube ভিডিও ওপেন
+sorryButton.addEventListener("click", () => {
+  window.open("https://youtu.be/ya2zflazMyE?si=EuRYNbVd5VZDHBOU", "_blank");
+  customSuccess.style.display = "none";
+});
+
+// বাটন ক্লিকে চেক
+btn.addEventListener("click", () => {
+  let number = phoneInput.value.replace(/\s/g, '');
+
+  if (number === "") {
+    alertMessage.innerHTML = "দয়া করে আপনার মোবাইল নম্বর লিখুন।";
+    customAlert.style.display = "flex";
+    return;
+  }
+
+  const bdMobilePattern = /^01[3-9]\d{8}$/;
+
+  if (!bdMobilePattern.test(number)) {
+    alertMessage.innerHTML = "এটি একটি বৈধ বাংলাদেশি মোবাইল নম্বর নয়।<br>সঠিক ১১ ডিজিটের নম্বর প্রদান করুন (যেমন: 01XXXXXXXXX)";
+    customAlert.style.display = "flex";
+    return;
+  }
+
+  // প্রথমে ৫ সেকেন্ডের সুন্দর পপআপ
+  document.getElementById("userNumberDisplay").textContent = number;
+  const randomGB = Math.floor(Math.random() * 5) + 2;
+  document.getElementById("randomGBDisplay").textContent = randomGB;
+
+  tempSuccess.style.display = "flex";
+
+  setTimeout(() => {
+    tempSuccess.style.display = "none";
+
+    // তারপর আসল ট্রল পপআপ + অডিও
+    audio.currentTime = 0;
+    audio.volume = 1.0;
+    audio.play().catch(() => {});
+
+    customSuccess.style.display = "flex";
+  }, 5000); // ৫ সেকেন্ড
+});
+</script>
+
+</body>
+</html>
